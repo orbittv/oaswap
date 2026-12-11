@@ -319,6 +319,22 @@ body {
 .pill--lavender { background: rgba(184, 158, 255, 0.2); color: #dfd2ff; }
 .pill--coral { background: rgba(255, 124, 146, 0.2); color: #ffc7d1; }
 
+/* Витринный баннер */
+.banner-card {
+  padding: 10px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.banner-card__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1024 / 500;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+}
+
 /* Заголовки секций */
 .section {
   margin-bottom: 30px;
